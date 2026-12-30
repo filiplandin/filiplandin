@@ -1,27 +1,21 @@
-# 👋 Hi, I'm Filip Landin
+# Filip Landin
 
-M.Sc. Data Science & AI, [Chalmers University of Technology](https://www.chalmers.se/en/)
-Data Scientist | ML Engineer | AI Researcher | Educator  
+AI engineer & builder based in Sweden. I like understanding how models work, then turning that understanding into products people can use.
 
----
+- **ML engineering:** previously at Unbox AI, working on behavior foundation models, distributed PyTorch training and large-scale data pipelines.
+- **Research:** M.Sc. Data Science & AI, Chalmers. Co-author of [Do Factual Recall Mechanisms Carry over from Text to Speech in Multimodal Language Models?](https://aclanthology.org/2026.starsem-conference.28/) (*SEM 2026, San Diego).
+- **Startups:** Visiting Analyst at byFounders, exploring early-stage technical companies in the New Nordics.
+- **Entrepreneurship:** previously co-founded Sävelången Wake Club with Viktor Sjöström, offering coached wakeboarding sessions in collaboration with [Nääs Fabriker](https://www.naasfabriker.se/pressmeddelanden/sommar-pa-naas-fabriker-betyder-hemgjorda-glassnyheter-ny-konst-i-studion-och-wakeboard-pa-sjon-savelangen-bland-mycket-annat/).
 
-## 🔭 Current Work
-- **Mechanistic Interpretability**: Master's thesis on tracing factual associations in Speech Language Models.  
-- **Applied AI**: ML Engineer at Unbox AI, building behavior foundation models at scale
-- **Private Tutoring**: In my free time, I also tutor students in math, physics, and AI
+## Selected work
 
----
+| Project | What it explores |
+| --- | --- |
+| [Lovelight](https://github.com/filiplandin/lovelight) | A bookkeeping prototype combining document extraction, deterministic validation, human review and bank reconciliation. |
+| [Coding-agent evaluation](https://github.com/filiplandin/small-corti-eval) | A reproducible 10-task Python benchmark with isolated workspaces, hidden grading and integrity checks. |
+| [Aristotle](https://github.com/filiplandin/aristotle) | A multimodal prototype that synchronizes generated narration and slides to explore beliefs. |
+| [Artemis Wildlife Portal](https://github.com/filiplandin/artemis-wildlife-portal) | A full-stack LLM-integrated application built by an eight-person team; Scrum Master and GenAI backend. |
 
-## 🚀 key Projects
-- [**Artemis Wildlife Portal**](https://github.com/filiplandin/artemis-wildlife-portal) — Full-stack LLM-integrated app built by a team of 8 (Scrum Master + GenAI backend).  
-- [**Music Genre Classification**](https://github.com/filiplandin/Music-Genre-Classification) — ML project on the GTZAN dataset.
-- [**Math Coach Website**](https://github.com/filiplandin/math-coach-website) — a small MVP tutoring site in Next.js
-- [**PDF Token Estimator**](https://github.com/filiplandin/get-num-tokens-from-pdf) — Utility to count tokens in PDFs and estimate LLM cost.  
+I'm particularly curious about robotics, applied AI and better ways to learn. I enjoy connecting with people who are obsessed with a real problem and want to build something ambitious.
 
----
-
-## 📫 Contact
-- [LinkedIn](https://www.linkedin.com/in/filiplandin/)  
-
----
-> *Curious mind, always learning — blending data, AI, and education.*
+[LinkedIn](https://www.linkedin.com/in/filiplandin/) · [Research paper](https://aclanthology.org/2026.starsem-conference.28/)
