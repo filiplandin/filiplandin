@@ -5,6 +5,7 @@ AI engineer & builder based in Sweden. I like understanding how models work, the
 - **ML engineering:** previously at Unbox AI, working on behavior foundation models, distributed PyTorch training and large-scale data pipelines.
 - **Research:** M.Sc. Data Science & AI, Chalmers. Co-author of [Do Factual Recall Mechanisms Carry over from Text to Speech in Multimodal Language Models?](https://aclanthology.org/2026.starsem-conference.28/) (*SEM 2026, San Diego).
 - **Startups:** Visiting Analyst at byFounders, exploring early-stage technical companies in the New Nordics.
+- **Entrepreneurship:** previously co-founded Sävelången Wake Club with Viktor Sjöström, offering coached wakeboarding sessions in collaboration with [Nääs Fabriker](https://www.naasfabriker.se/pressmeddelanden/sommar-pa-naas-fabriker-betyder-hemgjorda-glassnyheter-ny-konst-i-studion-och-wakeboard-pa-sjon-savelangen-bland-mycket-annat/).
 
 ## Selected work
 
